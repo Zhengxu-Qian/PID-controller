@@ -2,17 +2,18 @@
 
 A Python simulation of a quadcopter flying to a target position, controlled by cascaded PID loops. I built it in three stages, from a 1D altitude model up to a full 3D model with 6 degrees of freedom.
 
-![Flight path from the start to the target at (3, -2, 5) m with baseline PID values](images/flight%20path%20%28small%20distance%2C%20baseline%20PID%20values%29.png)
 Flight path from the start to the target at (3, -2, 5) m with baseline PID values
+![Flight path from the start to the target at (3, -2, 5) m with baseline PID values](images/flight%20path%20%28small%20distance%2C%20baseline%20PID%20values%29.png)
 
-![Flight path from the start to the target at (3, -2, 5) m with tuned PID values](images/flight%20path%20%28small%20distance%2C%20tuned%20PID%20values%29.png)
 Flight path from the start to the target at (3, -2, 5) m with tuned PID values
+![Flight path from the start to the target at (3, -2, 5) m with tuned PID values](images/flight%20path%20%28small%20distance%2C%20tuned%20PID%20values%29.png)
 
-![Flight path from the start to the target at (30, -20, 50) m with baseline PID values](images/flight%20path%20%28large%20distance%2C%20baseline%20PID%20values%29.png)
 Flight path from the start to the target at (30, -20, 50) m with baseline PID values
+![Flight path from the start to the target at (30, -20, 50) m with baseline PID values](images/flight%20path%20%28large%20distance%2C%20baseline%20PID%20values%29.png)
 
-![Flight path from the start to the target at (30, -20, 50) m with tuned PID values](images/flight%20path%20%28large%20distance%2C%20tuned%20PID%20values%29.png)
 Flight path from the start to the target at (30, -20, 50) m with tuned PID values
+![Flight path from the start to the target at (30, -20, 50) m with tuned PID values](images/flight%20path%20%28large%20distance%2C%20tuned%20PID%20values%29.png)
+
 
 ## How it works
 
