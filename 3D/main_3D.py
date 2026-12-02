@@ -77,6 +77,6 @@ else:
 print(x_overshoot, y_overshoot, z_overshoot)
 
 plot_position(t_log, x_log, y_log, z_log, x_sp, y_sp, z_sp)
-# plot_three_dimension(x_log, y_log, z_log, x_sp, y_sp, z_sp)
+plot_three_dimension(x_log, y_log, z_log, x_sp, y_sp, z_sp)
 plot_angle(t_log, roll_log, pitch_log, yaw_log)
-# plot_thrust(t_log, T_front_log, T_left_log, T_back_log, T_right_log)
+plot_thrust(t_log, T_front_log, T_left_log, T_back_log, T_right_log)
