@@ -23,6 +23,14 @@ def derivatives(state, inputs, params):
     dq_dt = tau_y / Iy
     dr_dt = tau_z / Iz
 
+    # --- additional forces in the environment ---
+    # dvx_dt += 1
+    # dvy_dt += -1
+    # dvz_dt += 1
+    # dp_dt += 1
+    # dq_dt += 1
+    # dr_dt += 1
+
 
     return np.array([dx_dt, dy_dt, dz_dt,
                      droll_dt, dpitch_dt, dyaw_dt,
